@@ -10,31 +10,34 @@ we can build simple UI using html, css and js but when it comes to complex sites
 ## Why to use React over Vanilla JS ?
 
 - Virtual DOM --> react uses a concept called Virtual DOM which make only the necessary changes in the DOM Tree instead of chainging the entire DOM as is the case in JS.
-- Reusability --> using components avoids repetitive code thus reducing load and improving performance
+- Reusability --> using component based rendering avoids repetitive code thus improving performance and speed
 - Developer Experience --> using JSX + Devtools it is easier to write code and debug
 
 
 # 01 BasicSetup 
 
-- NodeJS --> https://nodejs.org/en/download required to support npm packagess
+- NodeJS --> we need Nodejs to support npm packages can be downlaoded from the given link
 - VSCode or any IDE of your choice (I am using VSCode for this presentation)
   
-- To setup a React Project earlier create-react-app (CRA) was used but now this is deprecated due to maintainability and scalability issue we can use alternative tools like  vite, parcel etc 
+- To setup a React Project earlier create-react-app (CRA) tool was used but now this is deprecated due to maintainability and scalability issues we can use alternative tools like  vite, parcel etc 
 
-I am using vite and it is the most commonly used and recommendned tool 
+I am using vite for this presentation as it is the most commonly used and recommendned tool 
 
-here is the setup steps of a simple project
+here are the setup steps to build a simple project using vite
 
 ![alt text](image.png)
 
 Project name should not contain any special character or whitespaces but can contain undersocre(_) and hyphen(-)
+
+cd into the given folder
+
 npm i to install dependencies
 
 # Folder Structure
 
-- node_modules --> contains all the external dependencies / npm packages that our project needs. This is managed automatically by npm install. We normally do not edit anything inside this folder.
+- `node_modules` --> contains all the external dependencies / npm packages that our project needs. This is managed automatically by npm install. Do not edit anything inside this folder.
 - public folder -->  contains all public static assets like images, icons etc. 
-- package.json --> it contains metadata about our project  , dependencies , dev dependencies and scripts   (can install other dependencies by using npm install commmand)
+- package.json --> it contains metadata about our project like:  dependencies , dev dependencies and scripts   (can install other dependencies by using npm install commmand)
 - package-lock.json --> it locks a stable versions of every dependency to ensure consistent installs across all systems
 - Readme.md --> it conatins basic info about project
 - gitignore --> it contains all the files that git should ignore (ensure node modules is there as it can be downloaded simply by running npm i)

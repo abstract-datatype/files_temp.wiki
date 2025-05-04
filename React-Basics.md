@@ -142,7 +142,7 @@ so always use updater function
 
 another example of using updater function is to add a new element to an array
 
-in updateArray example 
+in **updateArray** example 
 
 if we simple print arr then it will print all the value of arr in a single line
 
@@ -159,8 +159,8 @@ we can see we have not  clicked the button still the event is triggered therefor
 
 
 # useEffect Hook
-The useEffect Hook allows us to perform side effects in your components.
-For example, useEffect does some codes when the component re-renders, when state value changes, etc.
+The useEffect Hook allows us to perform side effects / side actions in your components.
+useEffect runs some code when the component re-renders, when state value changes, etc.
 
 *Uses:*
 - DOM Manipulation

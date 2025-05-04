@@ -153,7 +153,6 @@ For example, useEffect does some codes when the component re-renders, when state
 *Uses:*
 - DOM Manipulation
 - Event listener
-- Subscriptions (real-time updates)
 - Fetching data from API
 - Cleanup on unmounting the component.
 
@@ -181,14 +180,18 @@ useEffect is used for API calls as API calls are side effects (they fetch data o
 this concludes the useEffect Hook
 
 # useComponent Hook
-It is used together with the useState Hook to share state between deeply nested components as it is difficult doing this with useState alone.
-basically it invloves no prop drilling
+useComponent hook is  used together with the useState Hook to share state between deeply nested components as it is very difficult doing this with useState alone.
+basically it invloves sending props from parent to child components.
 
-here we have for componennts namely comp A to comp D , such that comp a conatins comp b, comp b contains comp c and comp c congtains com d, now if a varibale that is present in comp a, we want to access it in comp d then we have to pass this as props in comp b then comp c then comp d then only we can acess that var then this var can be accessed this method is called prop drilling. this is not efficiednt and gets messy if our app is very large.
+here we have four componennts namely comp A to comp D , such that comp a conatins comp b, comp b contains comp c and comp c congtains com d, 
+
+now if we have a varibale/ state that is present in comp a, we want to access it in comp d then how do we do it?  we have to pass that variable as prop in comp b then from comp b to comp c then finally from comp c to comp d then only we can acess that var this method is called prop drilling. this is not efficiednt and gets messy if our app is very large. (show demo)
 
 to avoid this we use use context hook
-here we are creating a context named userContext (can be any name since var name is user hence named usercontext) and exporting this conext
-now we are imporing usercontext iand wrapping the content of comp b inside the provider component (Provider	is used to Shares data to all children via context) now can use this shared data anywhhere.
+1. creating usercontext
+
+here we are creating a context named userContext from createcontext (can be any name since var name is user hence named usercontext) and exporting this conext
+now we are imporing usercontext and whatever we want to share between components should be wrapped around a provider component (Provider is used to Shares data to all children via context) now can use this shared data anywhhere.
 
 we want to use this in comp d then we just import userconext and usecontext and use this syntax to access the variable . so no need to pass it through comp b and c so avoiding prop drilling
 
@@ -197,24 +200,42 @@ It is used to create a reference to a DOM element (i.e. it is used to grab an HT
 It is also used to persist values between re-renders
 
 demo1:
-useRef is an object that comntains only once value i.e. current here default value is set to 0 which we increment whenver we press the button click but we can see that no re-render happens
+all commented part uncomment and uncommented part comment
+we see re-render happening everytime the state changes (explined why is useEffect hook)
+
+useRef is an object that comntains only one value i.e. current, here in this case default value of current is set to 0 which we increment whenver we press the button click but we can see that no re-render happens
 
 demo2:
 here we are grabbing/ accessing an input element using useref
 here we have created a button upon clicking that we focus the input element and change the backgroud color to yellow.
 so this another use case of useref
 
-this colcludes all the most used and imp hooks
+this concludes all the most used and imp hooks
 
 now the last topic is routes
 
-# Routes
+# Routers
 in react we need a way to handle navigation between different "pages" or views for this react routers are used
+
 first install react router dom
 
-here we can see there are {link to} and {routes path} two section what are they used for
-Link to : “When clicked, change the URL to /about” link . Think of it as the "destination mapping".
-Route path : “When the URL is /about, show the <About /> component.” Think of it as the "navigation trigger".
+go to main.jsx
+
+wherever we want to implement routes functionality wrap it around BrowserRouter here we are wrapping it around app.jsx 
+
+go to app.jsx 
+
+here we are defining routes i.e which component to render based on user prefernece
+define all the routes
+
+go to navbar:
+this contains all the navigation links 
+
+lets see if this wroks or not (give demo)
+
+we can see there are two things one is {link to} inside navbar and other is {routes path} inside app.jsx this might be confusing so lets clear that also
+Link to : “When clicked, change the URL to /about” link i.e base url + /about . Think of it as the "destination mapping".
+Route path : “When the URL is base url + /about, then only render the <About /> component.” Think of it as the "navigation trigger".
 
 That's preety much it in the react basics section 
 there are other advanced topics as well like context api, react-redux and other things that i have not covered today.

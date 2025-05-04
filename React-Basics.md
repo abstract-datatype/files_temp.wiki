@@ -105,8 +105,13 @@ other than that we can use SASS as well for styling
 - A parent component can send data to a child component using props 
 -  we can access it using props.prop_name or destructure it and use it as variables
 
+explain codes
+
+component reusability
+
 # Hooks
 - Hooks allow function components to have access to state and other React features
+- it was introduced when react shifted from class based to function based components
 
 ## Some common Hooks:
 # useState Hook:

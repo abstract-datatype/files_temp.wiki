@@ -175,17 +175,23 @@ useEffect(callback_function, [dependecies])
 
 Three main categores:
 1. useEfect without dependency array
+
 This Runs after every render: runs in first render i.e. mounting and then in every re-render.
+
+(demo give) we can see when the simple component mounted then it first rendered and whenever there is any modifications in the page then this is rerendered, in the case we see whenever we increase the count it rerenders.
+
 Used rarely, because it can run too often and can cause performance issues.
 
-we can see when the simple component mounted then it first rendered and whenever there is any modifications in the page then this is rerendered everytime as in the case we see whenever we increase the count it rerenders.
-
 2. useEffect with empty dependency array
+
 this Runs only once, only during the mounting phase.
-Good for initial API calls Will not run again on state or prop changes.
+
+Good for initial API calls and Will not run again on state or prop changes.
 
 3. useEffect with dependency array
+
 this Runs after first render i.e mounting , and whenever the dependency changes .
+
 Used for responding to specific changes like prop/state updates.
 
 useEffect is used for API calls as API calls are side effects (they fetch data outside the component).We don’t want them to run on every render.
@@ -193,19 +199,27 @@ this concludes the useEffect Hook
 
 # useComponent Hook
 useComponent hook is  used together with the useState Hook to share state between deeply nested components as it is very difficult doing this with useState alone.
+
 basically it invloves sending props from parent to child components.
 
 here we have four componennts namely comp A to comp D , such that comp a conatins comp b, comp b contains comp c and comp c congtains com d, 
 
-now if we have a varibale/ state that is present in comp a, we want to access it in comp d then how do we do it?  we have to pass that variable as prop in comp b then from comp b to comp c then finally from comp c to comp d then only we can acess that var this method is called prop drilling. this is not efficiednt and gets messy if our app is very large. (show demo)
+now if we have a varibale/ state that is present in comp a here we have a var named user whose value is alice, we want to access it in comp d then how do we do it?  
+
+we have to pass that variable as prop in comp b then from comp b to comp c then finally from comp c to comp d then only we can acess that var.
+
+this method is called prop drilling. this is not efficiednt and gets messy if our app is very large. (show demo)
 
 to avoid this we use use context hook
 1. creating usercontext
 
 here we are creating a context named userContext from createcontext (can be any name since var name is user hence named usercontext) and exporting this conext
-now we are imporing usercontext and whatever we want to share between components should be wrapped around a provider component (Provider is used to Shares data to all children via context) now can use this shared data anywhhere.
 
-we want to use this in comp d then we just import userconext and usecontext and use this syntax to access the variable . so no need to pass it through comp b and c so avoiding prop drilling
+2. open componenta1
+
+now we are imporing usercontext, then whatever we want to share between components should be wrapped around a provider component and value should contain the variable we want to share, now can use this shared data anywhhere.
+
+we want to use this variable in comp d then we just import userconext and usecontext and use this syntax to access the variable . so no need to pass it through comp b and c so avoiding prop drilling
 
 # useRef Hook
 It is used to create a reference to a DOM element (i.e. it is used to grab an HTML element)

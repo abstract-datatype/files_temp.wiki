@@ -113,14 +113,16 @@ other than that we can use SASS as well for styling
 - useState Hook allows us to track state in a function component
 - Using useState, we can make variables that, when updated, will update the virtual DOM too.
 
-counter example:
+**(consolecounter --> counter --> updatecounter --> updatearay)**
+
+**counter** example:
 - imported useState hook
 - count is the current state value.
 - setCount is a function to update that state.
 
 - now if we increment or decrement the state values then the change value is reflected in UI as well 
 
-in updateCounter
+in **updateCounter**
 when we click increment by 3 we except count to be increased by +3 but we see it only increase by +1 why?
 To improve performance, react batches updates together — meaning it tries to group multiple updates in one go.
 so the count value is not updated with the latest value everytime
@@ -135,12 +137,12 @@ in updateArray example
 if we simple print arr then it will print all the value of arr in a single line
 so if we want to make a list out of this array then we can use the map method which is similar to map in python and return a list item constaining elements of the array
 now if we want to add a new element in the array we can use state , but if simply click addKiwi button it will add kiwi to the array by concatinating the kiwi valuw to the existing array
-here we have used an event handler called onClick which is nothing but if we click a button then what event will be triggered by this click here ae are updating the array / list
+
 we can use array destructuring method as well which essentially does the same thing
 
-this is the basic working of to do app as well , for removing an element we can use filter method which i am not demonstrating right now
+this concept is used in the making of to do app as well , for removing an element we can use filter method which i am not demonstrating right now
 
-next i can explain what if we want to call onClick event some default param for this i can write the code jsut right now 
+next i can explain what if we want to call **onClick event some default param** for this i can write the code jsut right now 
 we can see we have not  clicked the button still the event is triggered therefore when params are involved we call event handlers like this now when when we click the button then only event will get triggered
 
 

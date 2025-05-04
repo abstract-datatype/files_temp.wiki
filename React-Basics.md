@@ -128,20 +128,27 @@ component reusability
 - now if we increment or decrement the state values then the change value is reflected in UI as well 
 
 in **updateCounter**
+
 when we click increment by 3 we except count to be increased by +3 but we see it only increase by +1 why?
+
 To improve performance, react batches updates together — meaning it tries to group multiple updates in one go.
 so the count value is not updated with the latest value everytime
 
-to avoid this we use updater function which is same as previous function but here we update the count value by incrementing the previous value of count. so if we start with 0 which is the value of past count now after 1st inc it will become 1 then this will now become previous count then count value inc to 2 in next round and so on
+to avoid this we use updater function which is same as previous function but here we update the count value by incrementing the previous value of count. 
+
+so if we start with 0 which is the value of past count now after 1st inc it will become 1 then this will now become previous count then count value inc to 2 in next round and so on
 
 so always use updater function
 
 another example of using updater function is to add a new element to an array
 
 in updateArray example 
+
 if we simple print arr then it will print all the value of arr in a single line
+
 so if we want to make a list out of this array then we can use the map method which is similar to map in python and return a list item constaining elements of the array
-now if we want to add a new element in the array we can use state , but if simply click addKiwi button it will add kiwi to the array by concatinating the kiwi valuw to the existing array
+
+now if we want to add a new element in the array lets say if we want to add Kiwi in the fruits array for this i have created a function addKiwi but if we click this button then in sets the array value with a single element i.e. kiwi but if we use updater function and then click addKiwi button it will add kiwi to the array by concatinating the kiwi valuw to the existing array we can use destructuring method as well it works in the same way
 
 we can use array destructuring method as well which essentially does the same thing
 

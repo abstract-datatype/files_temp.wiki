@@ -50,9 +50,9 @@ Inside that
 - **main.jsx** --> entry point of our project
 Inside this
 - **StrictMode** --> it is nothing but a wrapper that enforce stricter checks , like it gives warning if unsafe methods are used 
-- finds an HTML Element with id root and create a React root element from it then ties this entire react app with this root element and renders the main.jsx and other component apps into DOM. so basically it injects the react app into the html element having id root
+- all of this code what it doe is it finds an HTML Element with id root and create a React root element from it then ties this entire react app with this root element and renders the main.jsx and other component apps into DOM. so basically it injects the react app into the html element having id root
 
-- app.jsx --> it is root component that defines the UI. We often divide it into smaller child components.
+- **app.jsx** --> it is root component that defines the UI. We often divide it into smaller child components.
 *this is the default snippent provided by vite remove everything and render a simple h1 element*
 
 This is how the react folder structure looks like

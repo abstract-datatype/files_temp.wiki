@@ -35,22 +35,22 @@ npm i to install dependencies
 
 # Folder Structure
 
-- `node_modules` --> contains all the external dependencies / npm packages that our project needs. This is managed automatically by npm install. Do not edit anything inside this folder.
-- public folder -->  contains all public static assets like images, icons etc. 
-- package.json --> it contains metadata about our project like:  dependencies , dev dependencies and scripts   (can install other dependencies by using npm install commmand)
-- package-lock.json --> it locks a stable versions of every dependency to ensure consistent installs across all systems
-- Readme.md --> it conatins basic info about project
-- gitignore --> it contains all the files that git should ignore (ensure node modules is there as it can be downloaded simply by running npm i)
-- index.html --> it is the main HTML of our project. Vite injects the final React app into the this file i.e. why react projects are called SPA (Single Page App).
+- **node_modules** --> contains all the external dependencies / npm packages that our project needs. This is managed automatically by npm install. Do not edit anything inside this folder.
+- **public folder** -->  contains all public static assets like images, icons etc. 
+- **package.json** --> it contains metadata about our project like:  dependencies , dev dependencies and scripts   (can install other dependencies by using npm install commmand)
+- **package-lock.json** --> it locks a stable versions of every dependency to ensure consistent installs across all systems
+- **Readme.md** --> it conatins basic info about project
+- **gitignore** --> it contains all the files that git should ignore (ensure node modules is there as it can be downloaded simply by running npm i)
+- **index.html** --> it is the main HTML of our project. Vite injects the final React app into the this file this is the reason why react projects are called SPA (Single Page App).
 
-- src folder --> it is the folder that we will mostly use.
+- **src folder** --> it is the folder that we will mostly use.
 Inside that
-- asset → all the component related assets are stored here and is exported from here only
+- **asset** → all the component related assets are stored here and is exported from here only
 
-- main.jsx --> entry point of our project
+- **main.jsx** --> entry point of our project
 Inside this
-- StrictMode --> it is nothing but a wrapper that enforce stricter checks , like it gives warning if unsafe methods are used 
-- finds an HTML Element with id root and create a React root element from it i.e. ties this react app with the root element and renders the component app into DOM. so basically it tells react to inject the component app into the html element having id root
+- **StrictMode** --> it is nothing but a wrapper that enforce stricter checks , like it gives warning if unsafe methods are used 
+- finds an HTML Element with id root and create a React root element from it then ties this entire react app with this root element and renders the main.jsx and other component apps into DOM. so basically it injects the react app into the html element having id root
 
 - app.jsx --> it is root component that defines the UI. We often divide it into smaller child components.
 *this is the default snippent provided by vite remove everything and render a simple h1 element*

@@ -232,8 +232,14 @@ we see re-render happening everytime the state changes (explined why is useEffec
 useRef is an object that comntains only one value i.e. current, here in this case default value of current is set to 0 which we increment whenver we press the button click but we can see that no re-render happens
 
 demo2:
-here we are grabbing/ accessing an input element using useref
-here we have created a button upon clicking that we focus the input element and change the backgroud color to yellow.
+here i am shoeing how to access or grab an html element
+
+useref -->used to get direct reference to a DOM element.
+
+inputref--> created to refernce the input element
+
+and we have created a button upon clicking that we focus the input element whose refernce is passed using the inputref and change the backgroud color of this input element to yellow.
+
 so this another use case of useref
 
 this concludes all the most used and imp hooks
